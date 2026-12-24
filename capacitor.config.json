@@ -1,0 +1,9 @@
+{
+  "appId": "com.ayham.atharcivilizations",
+  "appName": "أثر الحضارات",
+  "webDir": "public",
+  "bundledWebRuntime": false,
+  "server": {
+    "androidScheme": "https"
+  }
+}
